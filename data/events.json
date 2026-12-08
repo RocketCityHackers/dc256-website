@@ -5,7 +5,7 @@
     "startsAt": "2027-01-15T18:00:00-06:00",
     "location": "GigaParts Classroom, 6123 University Dr, Huntsville",
     "venueAddress": "GigaParts Classroom\n6123 University Dr\nHuntsville, AL 35806\nUnited States",
-    "collaboration": "Community partner: North Alabama Chapter of the Information System Security Association (NAC-ISSA). Food and a door prize courtesy of k>fivefour.",
+    "collaboration": "Door prize: one lucky attendee wins a seat in k>fivefour's Red Team Apprentice Course (RTAC) on demand, a $3,999 value!\nA huge thank you to our primary sponsor, k>fivefour, for the food and the RTAC prize.\nCommunity partner: North Alabama Chapter of the Information System Security Association (NAC-ISSA).",
     "sponsor": "k>fivefour, powered by Markon",
     "sponsorUrl": "https://www.markonsolutions.com/k54",
     "description": "Your browser ships with a list of about 50 certificate authorities that it trusts, without question, to vouch for the identity of any website. So what happens when one of them lies? James E.A., a cyber security engineer and system administrator, walks through how TLS trust works, the ready-made interception box Christopher Soghoian exposed in 2010, the software built to catch a compromised CA, why every proposed fix (HPKP, OCSP Must-Staple, Certificate Transparency) has fallen short, and the browser limitations that keep any of it from sticking. Free to attend, all skill levels welcome.",
