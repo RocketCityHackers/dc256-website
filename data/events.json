@@ -1,15 +1,15 @@
 [
   {
-    "id": "identify-intercept-2026-11",
-    "title": "November Meetup — Rae Baker & Bri Benson — Identify & Intercept: Protecting Your Family's Online Privacy",
-    "startsAt": "2026-11-20T18:00:00-06:00",
+    "id": "trust-no-cert-2027-01",
+    "title": "January Meetup — James E.A. — Infinite Trust, Zero Security: Problems with TLS PKI for the Web",
+    "startsAt": "2027-01-15T18:00:00-06:00",
     "location": "GigaParts Classroom, 6123 University Dr, Huntsville",
     "venueAddress": "GigaParts Classroom\n6123 University Dr\nHuntsville, AL 35806\nUnited States",
-    "collaboration": "In collaboration with Rocket City Sleuth Squad and DC256.",
-    "sponsor": "North Alabama Chapter of the Information System Security Association (NAC-ISSA)",
-    "sponsorUrl": "https://nac-issa.org/",
-    "description": "Join OSINT analysts Bri Benson and Rae Baker as they use their specialties in missing persons and counter human trafficking cases to guide you through identifying weak spots in your family's online privacy. In this talk, you'll learn practical ways to shrink your digital footprint through hands-on activities and case studies. This talk is aimed at both those already familiar with cyber security as well as anyone who desires to improve online privacy practices with their family, friends, and kids in mind.",
-    "image": "images/Identify_Intercept_Flyer_November.jpg",
-    "imageAlt": "Flyer for November 2026 DC256 Meetup - Rae Baker & Bri Benson - Identify & Intercept: Protecting Your Family's Online Privacy"
+    "collaboration": "Community partner: North Alabama Chapter of the Information System Security Association (NAC-ISSA). Food and a door prize courtesy of k>fivefour.",
+    "sponsor": "k>fivefour, powered by Markon",
+    "sponsorUrl": "https://www.markonsolutions.com/k54",
+    "description": "Your browser ships with a list of about 50 certificate authorities that it trusts, without question, to vouch for the identity of any website. So what happens when one of them lies? James E.A., a cyber security engineer and system administrator, walks through how TLS trust works, the ready-made interception box Christopher Soghoian exposed in 2010, the software built to catch a compromised CA, why every proposed fix (HPKP, OCSP Must-Staple, Certificate Transparency) has fallen short, and the browser limitations that keep any of it from sticking. Free to attend, all skill levels welcome.",
+    "image": "images/Trust_No_Cert_Flyer_January.jpg",
+    "imageAlt": "Flyer for January 2027 DC256 Meetup - James E.A. - Trust No Cert: Infinite Trust, Zero Security: Problems with TLS PKI for the Web"
   }
 ]
